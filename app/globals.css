@@ -409,13 +409,26 @@ svg {
 }
 
 @media (max-width: 600px) {
-  .header-inner { height: 58px; }
+  .header-inner {
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    padding-top: 10px;
+    padding-bottom: 8px;
+  }
+  .brand { max-width: 100%; }
   .brand-icon { width: 30px; height: 30px; }
-  .brand-text { font-size: 0.95rem; }
-  .brand-text small { font-size: 0.65rem; }
-  .nav a { padding: 6px 8px; font-size: 0.85rem; }
-  .hero { padding: 40px 0 48px; }
-  .section { padding: 56px 0; scroll-margin-top: 58px; }
+  .brand-text { font-size: 1rem; }
+  .brand-text small { font-size: 0.68rem; }
+  .nav {
+    width: 100%;
+    justify-content: center;
+    gap: 4px;
+  }
+  .nav a { padding: 4px 12px; font-size: 0.9rem; }
+  .hero { padding: 36px 0 48px; }
+  .section { padding: 56px 0; scroll-margin-top: 96px; }
   .fruit-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .fruit-card { padding: 18px 10px; }
   .fruit-icon { width: 76px; height: 76px; }
@@ -423,9 +436,8 @@ svg {
   .btn { flex: 1 1 auto; }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 360px) {
   .container { padding: 0 14px; }
-  .brand-text small { display: none; }
-  .nav { gap: 0; }
-  .nav a { padding: 6px 6px; font-size: 0.8rem; }
+  .brand-text { white-space: normal; }
+  .nav a { padding: 4px 8px; font-size: 0.85rem; }
 }
